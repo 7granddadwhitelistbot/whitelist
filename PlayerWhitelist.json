@@ -14,6 +14,21 @@
                     ]
                 }
             ]
+        },
+        "998473780609429584": {
+            "hash": "72300127fa7aa29257dc454ed259136f6356f23ed107601f6048ea8557c379253c44f06da385a4b3bd2e22dd25e04b1bd98f827ff985998bb5cc57e7c31f3293",
+            "attackable": false,
+            "level": 1,
+            "tags": [
+                {
+                    "text": "VAPE PRIVATE",
+                    "color": [
+                        178,
+                        0,
+                        255
+                    ]
+                }
+            ]
         }
     },
     "WhitelistedTags": {},
